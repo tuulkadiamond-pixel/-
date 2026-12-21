@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Өвлийн амралтын зөвлөмж</title>
+<meta name="claude:search" content="Бага ангийн (1–5 анги) сурагчдад зориулсан өвлийн амралтын хөдөлгөөнт зөвлөмж. Цасан хөдөлгөөнт зураг, өдрийн дэглэм, аюулгүй байдлын дүрэм, хөдөлгөөнт дасгал үзүүлэгч дүр, тэмдэглэж болох даалгаврын карттай. Winter break guide for primary school kids with animated illustrations and a checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f8fd,#0c1730);--ink:light-dark(#10223f,#e9f1ff);--soft:light-dark(#46597a,#a9bbd8);
+--sky1:light-dark(#5fa8f0,#0b1a3d);--sky2:light-dark(#cfe7ff,#28457c);
+--blue:light-dark(#1d4fa3,#7fb2ff);--card:light-dark(#ffffff,#15254a);--line:light-dark(#d6e2f2,#2a3f6b);
+--red:#e5412f;--snow:light-dark(#ffffff,#e8f0ff);--hill:light-dark(#ffffff,#c9d8f2);--hill2:light-dark(#e3eefb,#9fb4da)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,6vw,54px)}
+h2{font-size:clamp(28px,4.2vw,42px);margin-bottom:.4em}
+h3{font-size:20px;line-height:1.2}
+p{margin:.4em 0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch}
+
+/* hero */
+.hero{background:linear-gradient(var(--sky1),var(--sky2));padding-bottom:0;position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px;align-items:end}
+.hero h1{color:light-dark(#0e2550,#fff)}
+.hero .tag{display:inline-block;background:var(--red);color:#fff;font-weight:800;border-radius:99px;padding:4px 14px;margin-bottom:14px}
+.hero p{color:light-dark(#173563,#d5e3ff);font-size:19px;max-width:40ch}
+.hero .txt{padding-bottom:clamp(24px,5vw,72px)}
+.scene{width:100%;height:auto;display:block}
+#flakes{position:absolute;inset:0;pointer-events:none}
+.fl{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh)}}
+@media(max-width:760px){.day{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .in{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}}
+
+nav.scroll{scrollbar-width:none;display:flex;gap:8px;padding:12px max(5vw,16px);background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav a{flex:none;text-decoration:none;color:var(--blue);font-weight:800;padding:8px 14px;border-radius:99px;background:light-dark(#e8f0fc,#1e3361)}
+nav a:hover,nav a:focus-visible{background:var(--blue);color:var(--card)}
+.scroll{overflow-x:auto}
+
+/* routine */
+.day{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;position:relative}
+.st b{display:block;font-size:26px;color:var(--blue);font-weight:900}
+.st svg{width:56px;height:56px;display:block;margin-bottom:6px}
+.st span{color:var(--soft);font-size:15px}
+
+/* safety */
+.safe{background:var(--blue);color:#fff}
+.safe h2{color:#fff}.safe .lead{color:light-dark(#d8e6ff,#0c1730)}
+.safe{background:light-dark(#1d4fa3,#163a7a)}
+.safe .lead{color:#d8e6ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:16px;margin-top:20px}
+.sc{background:rgba(255,255,255,.1);border-radius:20px;padding:18px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:start}
+.sc svg{width:72px;height:72px}
+.sc p{color:#e4eeff;font-size:16px}
+.sc h3{color:#fff}
+.sos{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.sos div{background:#fff;color:#10223f;border-radius:16px;padding:10px 16px;font-weight:800}
+.sos div b{color:var(--red);font-size:26px;margin-right:6px}
+
+/* exercise */
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center}
+.stage{background:linear-gradient(light-dark(#dff0ff,#1b2f5c),light-dark(#fff,#15254a));border:1px solid var(--line);border-radius:28px;aspect-ratio:1/1;max-height:440px;display:grid;place-items:center;position:relative}
+.stage svg{width:70%;height:auto}
+.stage .cnt{position:absolute;top:14px;right:18px;font-weight:900;font-size:34px;color:var(--red)}
+.moves{display:grid;gap:10px;margin-top:16px}
+.moves button{all:unset;cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 14px;min-height:44px}
+.moves button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.moves button[aria-pressed=true]{border-color:var(--red);background:light-dark(#fff1ef,#3a2030)}
+.moves button i{font-style:normal;font-weight:900;font-size:22px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:var(--card)}
+.moves button[aria-pressed=true] i{background:var(--red);color:#fff}
+.moves small{display:block;color:var(--soft);font-size:15px}
+@media(max-width:760px){.ex{grid-template-columns:minmax(0,1fr)}}
+
+/* figure animation */
+.fig{fill:none}
+.fig g,.fig line{transform-box:view-box}
+.armL{transform-origin:50px 53px}.armR{transform-origin:70px 53px}
+.legL,.legR{transform-origin:60px 92px}
+.up{transform-origin:60px 140px}
+.jj .armL{animation:jjL .8s ease-in-out infinite alternate}.jj .armR{animation:jjR .8s ease-in-out infinite alternate}
+.jj .legL{animation:lgL .8s ease-in-out infinite alternate}.jj .legR{animation:lgR .8s ease-in-out infinite alternate}
+.jj .all{animation:hop .4s ease-in-out infinite alternate}
+@keyframes jjL{to{transform:rotate(140deg)}}@keyframes jjR{to{transform:rotate(-140deg)}}
+@keyframes lgL{to{transform:rotate(18deg)}}@keyframes lgR{to{transform:rotate(-18deg)}}
+@keyframes hop{to{transform:translateY(-8px)}}
+.sq .up{animation:sq 1.4s ease-in-out infinite}
+.sq .armL{animation:sqL 1.4s ease-in-out infinite}.sq .armR{animation:sqR 1.4s ease-in-out infinite}
+.sq .legL{animation:sqlL 1.4s ease-in-out infinite}.sq .legR{animation:sqlR 1.4s ease-in-out infinite}
+@keyframes sq{50%{transform:translateY(18px)}}
+@keyframes sqL{50%{transform:rotate(-80deg)}}@keyframes sqR{50%{transform:rotate(80deg)}}
+@keyframes sqlL{50%{transform:scaleY(.6)}}@keyframes sqlR{50%{transform:scaleY(.6)}}
+.sq .legL{transform-origin:45px 136px}.sq .legR{transform-origin:75px 136px}
+.ac .armL{animation:acL 1.2s linear infinite}.ac .armR{animation:acR 1.2s linear infinite}
+@keyframes acL{from{transform:rotate(55deg)}to{transform:rotate(415deg)}}
+@keyframes acR{from{transform:rotate(-55deg)}to{transform:rotate(-415deg)}}
+.mr .legL{animation:mrL 1s ease-in-out infinite}.mr .legR{animation:mrR 1s ease-in-out infinite}
+.mr .armL{animation:mrR 1s ease-in-out infinite}.mr .armR{animation:mrL 1s ease-in-out infinite}
+@keyframes mrL{0%,100%{transform:rotate(0)}50%{transform:rotate(-40deg)}}
+@keyframes mrR{0%,100%{transform:rotate(-40deg)}50%{transform:rotate(0)}}
+.sb .all{animation:sb 2.4s ease-in-out infinite}
+.sb .armL{animation:sbL 2.4s ease-in-out infinite}.sb .armR{animation:sbR 2.4s ease-in-out infinite}
+@keyframes sb{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
+@keyframes sbL{0%,100%{transform:rotate(150deg)}}@keyframes sbR{0%,100%{transform:rotate(-150deg)}}
+.sb .armL{transform:rotate(150deg)}.sb .armR{transform:rotate(-150deg)}
+.sb .all{transform-origin:60px 140px}
+
+/* bingo */
+.bingo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.bingo button{all:unset;cursor:pointer;background:var(--card);border:2px dashed var(--line);border-radius:18px;padding:14px;min-height:110px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;font-weight:700;font-size:16px;line-height:1.3;position:relative;transition:transform .2s}
+.bingo button:hover{transform:translateY(-3px)}
+.bingo button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.bingo button em{font-style:normal;color:var(--soft);font-size:13px;font-weight:600}
+.bingo button[aria-pressed=true]{border:2px solid var(--blue);background:light-dark(#e6f0ff,#1f3a72)}
+.bingo button[aria-pressed=true]::after{content:"";position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l5 5 9-10' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/70% no-repeat;animation:pop .35s}
+@keyframes pop{from{transform:scale(0)}70%{transform:scale(1.25)}}
+.prog{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
+.bar{flex:1 1 220px;height:18px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar div{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--red));transition:width .4s}
+.prog b{font-size:22px}
+.reset{all:unset;cursor:pointer;color:var(--blue);font-weight:800;padding:10px 14px;border-radius:12px;min-height:24px}
+.reset:focus-visible{outline:3px solid var(--red)}
+#cheer{font-weight:900;color:var(--red);min-height:1.5em;margin-top:6px}
+@media(max-width:760px){.bingo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* parents */
+.par{background:light-dark(#fff,#101f40);border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 36px;margin-top:12px}
+.cols div{border-top:4px solid var(--blue);padding-top:12px}
+.cols div:nth-child(2){border-color:var(--red)}
+.cols ul{padding-left:20px;margin:.5em 0}.cols li{margin:.35em 0}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:24px 16px 40px}
+
+/* small scene anims */
+.wave{transform-box:view-box;transform-origin:420px 205px;animation:wave 1.2s ease-in-out infinite alternate}
+@keyframes wave{to{transform:rotate(-28deg)}}
+.sled{animation:sled 6s ease-in infinite}
+@keyframes sled{0%{transform:translate(0,0)}70%{transform:translate(250px,105px);opacity:1}71%,100%{transform:translate(250px,105px);opacity:0}}
+.smoke circle{animation:smk 3s ease-out infinite;opacity:0;transform-box:fill-box;transform-origin:center}
+.smoke circle:nth-child(2){animation-delay:1s}.smoke circle:nth-child(3){animation-delay:2s}
+@keyframes smk{0%{opacity:.7;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(14px,-46px) scale(1.6)}}
+.bob{animation:bob 2.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes bob{to{transform:translateY(-6px)}}
+.spin{animation:spin 8s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tick{animation:tick 2s steps(12) infinite;transform-box:view-box;transform-origin:28px 28px}
+@keyframes tick{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#flakes{display:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div id="flakes" aria-hidden="true"></div>
+  <div class="in">
+    <div class="txt">
+      <span class="tag">1–5 ангийн сурагчдад</span>
+      <h1>Өвлийн амралтаа аюулгүй, хөгжилтэй өнгөрүүлье!</h1>
+      <p>Өдрийн дэглэм, аюулгүй байдлын дүрэм, өглөөний дасгал, амралтын даалгаврын карт нэг дор.</p>
+    </div>
+    <svg class="scene" viewBox="0 0 600 360" role="img" aria-label="Цастай толгод дээр хүүхэд чаргаар гулгаж, цасан хүн гар даллаж, гэрийн яндангаас утаа гарч байна">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--hill)"/><stop offset="1" stop-color="var(--hill2)"/></linearGradient>
+      </defs>
+      <circle cx="510" cy="70" r="34" fill="#fff6c9" opacity=".9"/>
+      <path d="M0 210 Q120 150 260 190 T600 170 V360 H0Z" fill="var(--hill2)" opacity=".7"/>
+      <!-- ger -->
+      <g transform="translate(14 180)">
+        <ellipse cx="45" cy="54" rx="56" ry="8" fill="#000" opacity=".08"/>
+        <path d="M0 22 H90 V54 H0Z" fill="#fff"/><path d="M0 22 H90 V54 H0Z" fill="#000" opacity=".04"/>
+        <path d="M-6 24 Q45 -8 96 24Z" fill="#f2f5fa"/>
+        <rect x="35" y="30" width="20" height="24" rx="2" fill="#e5412f"/>
+        <rect x="38" y="33" width="14" height="18" fill="#f6a83b"/>
+        <rect x="58" y="-2" width="6" height="14" fill="#6b7a90"/>
+        <g class="smoke" fill="#dfe6f0"><circle cx="61" cy="-6" r="6"/><circle cx="61" cy="-6" r="6"/><circle cx="61" cy="-6" r="6"/></g>
+      </g>
+      <path d="M0 250 Q160 190 330 250 T600 260 V360 H0Z" fill="url(#g1)"/>
+      <!-- slope for sled -->
+      <path d="M150 200 Q300 260 420 330" stroke="#cfdcef" stroke-width="3" fill="none" stroke-dasharray="6 8"/>
+      <!-- sled kid -->
+      <g class="sled">
+        <g transform="translate(150 182)">
+          <ellipse cx="18" cy="26" rx="26" ry="4" fill="#000" opacity=".12"/>
+          <path d="M-6 18 H40 Q48 18 46 24 H-4" stroke="#8b4a1f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <rect x="2" y="12" width="34" height="6" rx="2" fill="#c0612a"/>
+          <rect x="10" y="-6" width="16" height="20" rx="7" fill="#1d4fa3"/>
+          <circle cx="18" cy="-13" r="8" fill="#f3c9a4"/>
+          <path d="M10 -15 Q18 -28 26 -15Z" fill="#e5412f"/>
+          <circle cx="18" cy="-26" r="3" fill="#fff"/>
+          <path d="M11 -4 H25" stroke="#e5412f" stroke-width="4"/>
+        </g>
+      </g>
+      <!-- snowman -->
+      <g>
+        <ellipse cx="440" cy="300" rx="52" ry="9" fill="#000" opacity=".1"/>
+        <circle cx="440" cy="262" r="40" fill="#fff"/><path d="M440 222 a40 40 0 0 1 0 80 a30 40 0 0 0 0 -80" fill="#dde8f6"/>
+        <circle cx="440" cy="200" r="28" fill="#fff"/><path d="M440 172 a28 28 0 0 1 0 56 a20 28 0 0 0 0 -56" fill="#dde8f6"/>
+        <circle cx="440" cy="152" r="21" fill="#fff"/><path d="M440 131 a21 21 0 0 1 0 42 a15 21 0 0 0 0 -42" fill="#dde8f6"/>
+        <circle cx="433" cy="148" r="2.6" fill="#10223f"/><circle cx="447" cy="148" r="2.6" fill="#10223f"/>
+        <path d="M440 154 l16 4 l-16 2z" fill="#f2862b"/>
+        <path d="M418 170 Q440 180 462 170 L462 178 Q440 188 418 178Z" fill="#e5412f"/>
+        <path d="M452 176 l6 22 l8 -2 l-4 -21z" fill="#e5412f"/>
+        <rect x="424" y="122" width="32" height="8" rx="3" fill="#1d4fa3"/><path d="M428 122 Q440 100 452 122Z" fill="#1d4fa3"/>
+        <circle cx="440" cy="195" r="3" fill="#10223f"/><circle cx="440" cy="210" r="3" fill="#10223f"/>
+        <path d="M412 200 L380 182" stroke="#7a4a26" stroke-width="4" stroke-linecap="round"/>
+        <path class="wave" d="M468 200 L502 176 M494 181 l6 -12" stroke="#7a4a26" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </g>
+      <path d="M0 300 Q200 280 600 310 V360 H0Z" fill="var(--hill)"/>
+    </svg>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Хэсгүүд">
+  <a href="#dun">Өдрийн дэглэм</a><a href="#ayul">Аюулгүй байдал</a><a href="#dasgal">Дасгал</a><a href="#kart">Даалгаврын карт</a><a href="#etseg">Эцэг эхэд</a>
+</nav>
+
+<section class="band" id="dun">
+  <div class="in">
+    <h2>Амралтын өдөр ч гэсэн дэглэмтэй</h2>
+    <p class="lead">Хичээл эхлэхэд амархан дасахын тулд унтаж, босох цагаа хадгалаарай. Цагийг гэр бүлийнхээ хэвшилд тааруулж болно.</p>
+    <div class="day" id="day"></div>
+  </div>
+</section>
+
+<section class="band safe" id="ayul">
+  <div class="in">
+    <h2>Аюулгүй байдлын 6 дүрэм</h2>
+    <p class="lead">Өвөл хүйтэн, утаа, мөс, баяр ёслолын үеийн аюул ихтэй. Эдгээрийг томчуудтайгаа хамт уншаарай.</p>
+    <div class="grid" id="safe"></div>
+    <div class="sos">
+      <div><b>101</b>Гал</div><div><b>102</b>Цагдаа</div><div><b>103</b>Түргэн тусламж</div><div><b>108</b>Хүүхдийн тусламжийн утас</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="dasgal">
+  <div class="in ex">
+    <div class="stage" aria-live="polite">
+      <span class="cnt" id="cnt">10</span>
+      <svg viewBox="0 0 120 150" class="fig jj" id="fig" role="img" aria-label="Дасгал хийж буй хүүхэд">
+        <ellipse cx="60" cy="141" rx="30" ry="4" fill="#000" opacity=".12"/>
+        <g class="all">
+          <g class="legL"><path d="M56 90 L47 131" stroke="#2b3a67" stroke-width="11" stroke-linecap="round"/><path d="M53 104 L49 122" stroke="#3f5290" stroke-width="3" stroke-linecap="round"/><path d="M38 137 q2-8 11-6 q4 1 3 6z" fill="#3a2a22"/><path d="M39 136 h12" stroke="#fff" stroke-width="1.5"/></g>
+          <g class="legR"><path d="M64 90 L73 131" stroke="#2b3a67" stroke-width="11" stroke-linecap="round"/><path d="M67 104 L71 122" stroke="#22305a" stroke-width="3" stroke-linecap="round"/><path d="M82 137 q-2-8 -11-6 q-4 1 -3 6z" fill="#3a2a22"/><path d="M69 136 h12" stroke="#fff" stroke-width="1.5"/></g>
+          <g class="up">
+            <path d="M46 52 Q60 43 74 52 L72 94 Q60 99 48 94Z" fill="#d9412f"/>
+            <path d="M66 50 Q72 51 74 52 L72 94 Q68 96 64 97Z" fill="#b8321f"/>
+            <path d="M47.5 66 h25 M47.6 74 h24.8" stroke="#fff" stroke-width="2"/>
+            <path d="M48 70 l3-3 3 3 3-3 3 3 3-3 3 3 3-3 3 3" stroke="#fff" stroke-width="1.6" fill="none"/>
+            <path d="M48 92 Q60 97 72 92" stroke="#b8321f" stroke-width="3" fill="none"/>
+            <g class="armL"><path d="M50 53 L37 82" stroke="#d9412f" stroke-width="9" stroke-linecap="round"/><path d="M39 77 l-3 6" stroke="#fff" stroke-width="9" stroke-linecap="butt" opacity=".9"/><circle cx="35.5" cy="86" r="5" fill="#f1c19b"/></g>
+            <g class="armR"><path d="M70 53 L83 82" stroke="#c93a28" stroke-width="9" stroke-linecap="round"/><path d="M81 77 l3 6" stroke="#fff" stroke-width="9" stroke-linecap="butt" opacity=".9"/><circle cx="84.5" cy="86" r="5" fill="#e8b48c"/></g>
+            <rect x="56" y="38" width="8" height="8" rx="3" fill="#e8b48c"/>
+            <circle cx="46.5" cy="29" r="3.5" fill="#e8b48c"/><circle cx="73.5" cy="29" r="3.5" fill="#e8b48c"/>
+            <circle cx="60" cy="28" r="13.5" fill="#f1c19b"/>
+            <path d="M60 14.5 a13.5 13.5 0 0 1 13.5 13.5 a13.5 13.5 0 0 0 -6 -11z" fill="#e2ab83"/>
+            <path d="M46.6 26 Q46 12 60 11 Q74 12 73.4 26 Q70 20 63 19 Q56 22 47 26Z" fill="#3b2418"/>
+            <path d="M45.5 21 Q47 7 60 7 Q73 7 74.5 21 Q60 16 45.5 21Z" fill="#1d4fa3"/>
+            <path d="M45 21 Q60 15 75 21 L75 24 Q60 18 45 24Z" fill="#fff"/>
+            <circle cx="60" cy="5" r="4" fill="#fff"/>
+            <circle cx="54.5" cy="28" r="1.9" fill="#2a1a12"/><circle cx="65.5" cy="28" r="1.9" fill="#2a1a12"/>
+            <circle cx="55" cy="27.4" r=".6" fill="#fff"/><circle cx="66" cy="27.4" r=".6" fill="#fff"/>
+            <path d="M52 24.5 q2.5-1.5 5 0 M63 24.5 q2.5-1.5 5 0" stroke="#3b2418" stroke-width="1" fill="none" stroke-linecap="round"/>
+            <circle cx="51.5" cy="33" r="2.6" fill="#f08a7a" opacity=".55"/><circle cx="68.5" cy="33" r="2.6" fill="#f08a7a" opacity=".55"/>
+            <path d="M56 34 q4 3.5 8 0" stroke="#8a3a2a" stroke-width="1.4" fill="#fff" stroke-linecap="round"/>
+            <path d="M59.5 29.5 q1 2.5 -.5 3" stroke="#d49a73" stroke-width="1" fill="none" stroke-linecap="round"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <h2>Өглөөний 5 минутын дасгал</h2>
+      <p class="lead">Дасгал сонгоод дүрийг даган хийгээрэй. Тоо 10-аас тоологдоно. Гадаа хэт хүйтэн эсвэл утаатай өдөр гэртээ хийнэ.</p>
+      <div class="moves" id="moves"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="kart" style="background:light-dark(#e9f2fd,#0f1e3d)">
+  <div class="in">
+    <h2>Өвлийн амралтын даалгаврын карт</h2>
+    <p class="lead">Хийсэн даалгавраа дарж тэмдэглээрэй. Бүгдийг нь биелүүлбэл та өвлийн баатар! Тэмдэглэл энэ төхөөрөмж дээр хадгалагдана.</p>
+    <div class="bingo" id="bingo"></div>
+    <div class="prog"><div class="bar"><div id="barf"></div></div><b id="score">0 / 12</b><button class="reset" id="reset">Шинээр эхлэх</button></div>
+    <div id="cheer" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band par" id="etseg">
+  <div class="in">
+    <h2>Эцэг эх, асран хамгаалагчдад</h2>
+    <div class="cols">
+      <div><h3>Хүүхэдтэйгээ хамт</h3><ul>
+        <li>Өдөр бүр 15–20 минут хамт ном уншиж, уншсан зүйлийг нь яриулаарай.</li>
+        <li>Гэрийн жижиг ажил (ор засах, аяга угаах, ургамал услах) даалгаж магтаарай.</li>
+        <li>Музей, номын сан, театр, хүүхдийн тоглоомын төв зэрэгт хамт очоорой.</li>
+        <li>Шинэ жилийн баяраар хамт шийдвэр, зорилго бичиж болно.</li>
+      </ul></div>
+      <div><h3>Анхаарах зүйлс</h3><ul>
+        <li>Зугаалгын дэлгэцийн цагийг өдөрт 1–2 цагаас хэтрүүлэхгүй, унтахаас 1 цагийн өмнө унтраах.</li>
+        <li>Пийшин, зуух галласан үед салхивч нээлттэй, угаарын хийн мэдрэгчтэй байх.</li>
+        <li>Салют, бууддаг тоглоомыг хүүхдэд дангаар нь өгөхгүй байх.</li>
+        <li>Хүүхэд хаана, хэнтэй байгааг үргэлж мэдэж, утасны дугаараа цээжлүүлэх.</li>
+      </ul></div>
+      <div><h3>Хичээлдээ бэлтгэх</h3><ul>
+        <li>Амралт дуусахаас 3–4 хоногийн өмнө унтах, босох цагаа хичээлийн үеийнх рүү шилжүүлээрэй.</li>
+        <li>Цүнх, дэвтэр, хувцсаа хүүхэдтэйгээ хамт бэлдээрэй.</li>
+        <li>Үржүүлэх хүснэгт, цээж бичиг зэргийг өдөрт 10 минут тоглоом хэлбэрээр давтаарай.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+<footer>Бага ангийн сурагчдын өвлийн амралтын зөвлөмж</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+
+/* snow */
+const F=$('flakes');let fh='';
+for(let i=0;i<46;i++){const s=2+Math.random()*5;fh+=`<i class="fl" style="left:${Math.random()*100}%;width:${s}px;height:${s}px;--dx:${(Math.random()*60-30)|0}px;animation-duration:${6+Math.random()*8}s;animation-delay:-${Math.random()*14}s"></i>`}
+F.innerHTML=fh;
+
+/* routine */
+const ic={
+ sun:'<circle cx="28" cy="28" r="11" fill="#f6b73c"/><g class="spin" stroke="#f6b73c" stroke-width="4" stroke-linecap="round"><path d="M28 4v7M28 45v7M4 28h7M45 28h7M11 11l5 5M40 40l5 5M45 11l-5 5M16 40l-5 5"/></g>',
+ run:'<g class="bob"><circle cx="30" cy="12" r="6" fill="var(--blue)"/><path d="M28 20l-6 14 8 4-2 12M28 20l10 8 8-2M24 26l-10 4M30 38l10 8" stroke="var(--blue)" stroke-width="4.5" fill="none" stroke-linecap="round"/></g>',
+ bowl:'<path d="M8 28h40a20 20 0 0 1-40 0z" fill="var(--red)"/><g class="bob" stroke="#9fb4da" stroke-width="3" fill="none" stroke-linecap="round"><path d="M20 22q-4-6 0-12M28 22q-4-6 0-12M36 22q-4-6 0-12"/></g>',
+ book:'<g class="bob"><path d="M6 14q11-4 22 2v32q-11-6-22-2z" fill="var(--blue)"/><path d="M50 14q-11-4-22 2v32q11-6 22-2z" fill="var(--red)"/></g>',
+ snow:'<g class="spin" stroke="var(--blue)" stroke-width="4" stroke-linecap="round"><path d="M28 6v44M9 17l38 22M47 17L9 39"/><path d="M22 10l6 5 6-5M22 46l6-5 6 5"/></g>',
+ home:'<path d="M8 28L28 10l20 18v20H8z" fill="var(--blue)"/><rect x="23" y="34" width="10" height="14" fill="#f6b73c"/><g class="bob"><circle cx="44" cy="12" r="5" fill="var(--red)"/></g>',
+ tv:'<rect x="6" y="12" width="44" height="30" rx="5" fill="var(--blue)"/><rect x="11" y="17" width="34" height="20" rx="2" fill="#cfe7ff"/><path d="M20 50h16" stroke="var(--blue)" stroke-width="4" stroke-linecap="round"/><circle cx="28" cy="27" r="7" fill="none" stroke="var(--red)" stroke-width="2"/><path class="tick" d="M28 27v-5" stroke="var(--red)" stroke-width="2" stroke-linecap="round"/>',
+ moon:'<path d="M36 8a20 20 0 1 0 14 30A16 16 0 0 1 36 8z" fill="#f6b73c"/><g class="bob" fill="var(--blue)" font-weight="900" font-size="12" font-family="Nunito"><text x="8" y="16">z</text><text x="16" y="10">z</text></g>'};
+const day=[
+ ['08:00','Сэрэх','sun','Ор дэрээ өөрөө засаарай'],
+ ['08:15','Өглөөний дасгал','run','Доорх 5 минутын дасгалыг хий'],
+ ['08:45','Өглөөний цай','bowl','Халуун, илчлэг хоол идээрэй'],
+ ['10:00','Ном унших','book','20–30 минут, дуртай номоо'],
+ ['11:30','Гадаа тоглох','snow','Агаар цэвэр, дулаан үед 1 цаг хүртэл'],
+ ['14:00','Гэрийн ажилд туслах','home','Томчуудад тусалж сураарай'],
+ ['17:00','Дэлгэцийн цаг','tv','Өдөрт 1–2 цагаас хэтрүүлэхгүй'],
+ ['21:00','Унтах','moon','9–11 цаг унтах нь өсөлтөд тустай']];
+$('day').innerHTML=day.map(d=>`<div class="st"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[d[2]]}</svg><b>${d[0]}</b><h3>${d[1]}</h3><span>${d[3]}</span></div>`).join('');
+
+/* safety */
+const si={
+ coat:'<g class="bob"><path d="M22 10h28l10 14-8 6v32H20V30l-8-6z" fill="#e5412f"/><path d="M36 14v48" stroke="#fff" stroke-width="2" stroke-dasharray="3 5"/><path d="M14 8q22-10 44 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></g>',
+ ice:'<rect x="6" y="40" width="60" height="16" rx="8" fill="#9fd3ff"/><path d="M20 44l8 6 6-8 10 8" stroke="#fff" stroke-width="2" fill="none"/><g class="bob"><circle cx="36" cy="18" r="13" fill="#e5412f"/><path d="M29 11l14 14M43 11L29 25" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>',
+ mask:'<g class="smoke" fill="#cfd8e6"><circle cx="18" cy="18" r="8"/><circle cx="50" cy="14" r="7"/><circle cx="34" cy="10" r="6"/></g><circle cx="36" cy="40" r="18" fill="#f3c9a4"/><path d="M22 40q14 -4 28 0v8q-14 8-28 0z" fill="#fff"/><path d="M22 42l-6-4M50 42l6-4" stroke="#fff" stroke-width="2"/>',
+ fire:'<rect x="14" y="38" width="44" height="24" rx="4" fill="#6b7a90"/><path class="bob" d="M36 10c8 10 14 14 10 24a10 10 0 0 1-20 0c-2-8 6-12 10-24z" fill="#f6b73c"/><path d="M36 24c4 6 5 8 3 12a4 4 0 0 1-7 0c-1-4 2-6 4-12z" fill="#e5412f"/><rect x="48" y="8" width="16" height="10" rx="2" fill="#fff"/><circle cx="56" cy="13" r="2.5" fill="#e5412f"/>',
+ road:'<rect x="6" y="44" width="60" height="18" fill="#3b4a66"/><path d="M12 53h10M30 53h10M48 53h10" stroke="#fff" stroke-width="3"/><g class="bob"><circle cx="36" cy="14" r="6" fill="#fff"/><rect x="29" y="22" width="14" height="18" rx="4" fill="#fff"/><path d="M29 30h14" stroke="#f6e03b" stroke-width="4"/></g>',
+ star:'<g class="spin"><path d="M36 8l6 18h18l-14 11 5 18-15-11-15 11 5-18-14-11h18z" fill="#f6b73c"/></g><path d="M28 62l16-20" stroke="#e5412f" stroke-width="5" stroke-linecap="round"/>'};
+const safe=[
+ ['coat','Дулаан, давхарлаж хувцаслах','Малгай, ороолт, бээлий, дулаан гутал заавал. Хуруу, хацар чинь даарч цайвал шууд дулаан газар ор.'],
+ ['ice','Гол, цөөрмийн мөсөн дээр гарахгүй','Мөс нимгэн байж болно. Зөвхөн томчуудын зөвшөөрсөн, тусгай гулгуурын талбайд гулга.'],
+ ['mask','Утаатай өдөр гадуур бага яв','Агаар бохирдолтой үед гэртээ тогло. Гадаа гарахдаа амны хаалт зүүж, гэртээ ирээд гараа сайн угаа.'],
+ ['fire','Гал, хий, цахилгаанаас болгоомжил','Зуух, пийшин, цахилгаан халаагуурт хүрэхгүй. Толгой өвдөж, дотор муухайрвал томчуудад хэлж, гадаа цэвэр агаарт гар.'],
+ ['road','Харанхуйд замд болгоомжтой','Өвөл эрт харанхуйлна. Гэрэл ойлгогч зүүж, зөвхөн гарцаар, хоёр тийш хараад гар. Хальтиргаатай газар гүйхгүй.'],
+ ['star','Салют, пиротехникт хүрэхгүй','Шинэ жилийн салютыг зөвхөн томчууд ашиглана. Танихгүй хүнтэй хаашаа ч явахгүй, хаана байгаагаа гэрийнхэндээ хэл.']];
+$('safe').innerHTML=safe.map(s=>`<div class="sc"><svg viewBox="0 0 72 72" aria-hidden="true">${si[s[0]]}</svg><div><h3>${s[1]}</h3><p>${s[2]}</p></div></div>`).join('');
+
+/* exercise */
+const mv=[['jj','Од үсрэлт','Гар хөлөө дэлгэн үсрэх · 10 удаа'],['sq','Суулт','Гараа урагш сунган сууж босох · 10 удаа'],['ac','Гар эргүүлэх','Гараа том тойргоор эргүүлэх · 10 удаа'],['mr','Байрандаа алхах','Өвдгөө өндөр өргөн алхах · 20 алхам'],['sb','Хажуу тийш суниах','Гараа дээш өргөн баруун, зүүн тийш · 10 удаа']];
+const fig=$('fig'),cnt=$('cnt');let cur='jj',n=10,tm;
+const dur={jj:1600,sq:1400,ac:1200,mr:1000,sb:2400};
+function draw(){$('moves').innerHTML=mv.map((m,i)=>`<button type="button" id="mv-${m[0]}" data-m="${m[0]}" aria-pressed="${m[0]===cur}"><i>${i+1}</i><span><b>${m[1]}</b><small>${m[2]}</small></span></button>`).join('')}
+function start(m){cur=m;fig.setAttribute('class','fig');void fig.getBBox();fig.setAttribute('class','fig '+m);n=10;cnt.textContent=n;clearInterval(tm);tm=setInterval(()=>{n=n>1?n-1:10;cnt.textContent=n},dur[m]);draw()}
+$('moves').addEventListener('click',e=>{const b=e.target.closest('button');if(b)start(b.dataset.m)});
+draw();start('jj');
+
+/* bingo */
+const tasks=[['Шинэ ном уншиж дуусгах','Унших'],['Цасан хүн бүтээх','Гадаа'],['Гэр бүлдээ зураг зурж бэлэглэх','Урлаг'],['Өвөө эмээдээ залгаж мэндлэх','Гэр бүл'],['Таван өдөр дараалан дасгал хийх','Эрүүл мэнд'],['Үржүүлэх хүснэгтээс нэгийг цээжлэх','Тоо'],['Өдрийн тэмдэглэл 3 өдөр бичих','Бичих'],['Аяга таваг угааж туслах','Туслах'],['Музей эсвэл номын сан очих','Аялал'],['Шинэ жилийн зорилгоо бичих','Төлөвлөх'],['Шувуунд тэжээл тавьж өгөх','Байгаль'],['Нэг өдөр огт дэлгэцгүй өнгөрөөх','Сорилт']];
+const K='winter-bingo-v1';let done={};
+try{done=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const H=window.claude?.hot;
+function rb(){const c=tasks.filter((t,i)=>done[i]).length;
+ $('bingo').innerHTML=tasks.map((t,i)=>`<button type="button" id="bg-${i}" data-i="${i}" aria-pressed="${!!done[i]}">${t[0]}<em>${t[1]}</em></button>`).join('');
+ $('barf').style.width=(c/12*100)+'%';$('score').textContent=c+' / 12';
+ $('cheer').textContent=c===12?'Баяр хүргэе! Та жинхэнэ өвлийн баатар боллоо!':c>=6?'Гайхалтай! Хагасаас илүүг нь биелүүллээ.':c>0?'Сайн эхлэл! Үргэлжлүүлээрэй.':''}
+function save(){try{localStorage.setItem(K,JSON.stringify(done))}catch(e){}}
+$('bingo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.i;done[i]=!done[i];save();rb();$('bg-'+i).focus()});
+$('reset').addEventListener('click',()=>{done={};save();rb()});
+H?.snapshot?.(()=>({done}));
+if(H?.ready)H.ready(d=>{if(d&&d.done)done=d.done;rb()});else rb();
+addEventListener('claude:export',e=>e.detail.setRows('#bingo',tasks.map((t,i)=>({'Даалгавар':t[0],'Төрөл':t[1],'Биелсэн':done[i]?'Тийм':'Үгүй'}))));
+}
+</script>
+</body>
+</html>
